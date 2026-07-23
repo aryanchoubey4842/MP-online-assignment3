@@ -1,14 +1,14 @@
 # Salary Prediction using Polynomial Regression
 
-**Author:** Akshat Garg  
+**Author:** Aryan Choubey  
 
-**Registration Number:** 23BCE10641 
+**Registration Number:** 23MIM10173 
 
-**Application Number:** IN26011052
+**Application Number:** IN26011810
 
 **Batch Number:** 1A
 
-**Email ID:** akshat.23bce10641@vitbhopal.ac.in 
+**Email ID:** aryan.23mim10173@vitbhopal.ac.in 
 
 ## Objective
 The objective of this project is to build a Polynomial Regression model (Degree = 3) to predict employee salaries based on their position level, capturing the non-linear relationship between hierarchy and compensation.
